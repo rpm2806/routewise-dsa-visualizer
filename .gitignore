@@ -1,0 +1,32 @@
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# C++ / Build
+engine/build/
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+cmake-build-*/
+
+# Emscripten generated (note: we commit the compiled wasm/js glue or build in CI - let's check)
+# Actually, committing frontend/public/wasm/ or building it in CI?
+# Committing prebuilt wasm in frontend/public/wasm/ ensures Vercel deploys cleanly even without emsdk on Vercel!
+# So we do NOT ignore frontend/public/wasm/.
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+.vercel/
